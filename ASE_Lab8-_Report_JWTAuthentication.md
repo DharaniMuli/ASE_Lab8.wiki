@@ -13,12 +13,12 @@ b.	Importing: const app= express();
 5.	Angular
 6.	JWT: 
 * Installation: npm install jsonwebtoken
-b.	Importing: const jwt= require(‘jsonwebtoken’);
-7.	Cors: below are commands used
-a.	Installation: npm install cors
-b.	Importing: const cors = require(‘cors’);
-c.	Enabling cors: app.use(cors());
-8.	Also need to setup nodejs for porting
+* Importing: const jwt= require(‘jsonwebtoken’)
+7.      Cors: below are commands used
+* Installation: npm install cors
+* Importing: const cors = require(‘cors’);
+8.      Enabling cors: app.use(cors());
+9.	Also need to setup nodejs for porting
  
 ![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab8/master/ASE_Lab8_Screenshots/1.png)
 
@@ -43,12 +43,14 @@ Our login.components.ts is  sending a request to nodejs server using url:http://
 
 ![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab8/master/ASE_Lab8_Screenshots/4.png)
 
-## Step-6:  We have our backend layer which handles authentication and creation of  JWT token.  By receiving request from “login” it creates token and send as  the same  with the response header and when it receives request from “getDetails” it verify the token received and authenticate and sends the payload as one of the response.
+## Step-6:  
+We have our backend layer which handles authentication and creation of  JWT token.  By receiving request from “login” it creates token and send as  the same  with the response header and when it receives request from “getDetails” it verify the token received and authenticate and sends the payload as one of the response.
 
 ![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab8/master/ASE_Lab8_Screenshots/5.png)
  
 
-## Step-7: We are using local storage to get data from login component and sending a request along with “token” for verification using HttpHeaders and receiving payload as a response.
+## Step-7:
+ We are using local storage to get data from login component and sending a request along with “token” for verification using HttpHeaders and receiving payload as a response.
  
 ![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab8/master/ASE_Lab8_Screenshots/6.png)
 
