@@ -84,5 +84,7 @@ Our login.components.ts is  sending a request to nodejs server using url:http://
 * Contributed creation of Wiki page, report and lab submission.
 
 # Conclusion:
+
+As part of this exercise we gained new technique that is token based Authentication using JWT which we can also use this in our upcoming projects. 
  
 
