@@ -8,8 +8,8 @@ We make sure all the pre-requisites are ready before start of the project and be
 2.	Node
 3.	Npm
 4.	Expressjs : 
-a.	Installation: npm install express
-b.	Importing: const app= express();
+* Installation: npm install express
+* Importing: const app= express();
 5.	Angular
 6.	JWT: 
 * Installation: npm install jsonwebtoken
@@ -17,7 +17,7 @@ b.	Importing: const app= express();
 7. Cors: below are commands used
 * Installation: npm install cors
 * Importing: const cors = require(‘cors’);
-8.      Enabling cors: app.use(cors());
+8. Enabling cors: app.use(cors());
 9.	Also need to setup nodejs for porting
  
 ![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab8/master/ASE_Lab8_Screenshots/1.png)
