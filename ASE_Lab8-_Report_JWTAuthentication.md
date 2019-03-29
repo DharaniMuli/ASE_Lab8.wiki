@@ -14,7 +14,7 @@ b.	Importing: const app= express();
 6.	JWT: 
 * Installation: npm install jsonwebtoken
 * Importing: const jwt= require(‘jsonwebtoken’)
-7.      Cors: below are commands used
+7. Cors: below are commands used
 * Installation: npm install cors
 * Importing: const cors = require(‘cors’);
 8.      Enabling cors: app.use(cors());
